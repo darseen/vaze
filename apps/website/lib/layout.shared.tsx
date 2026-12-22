@@ -3,7 +3,7 @@ import type {
   LinkItemType,
 } from "fumadocs-ui/layouts/shared";
 import Image from "next/image";
-import logo from "@/public/vaze.png";
+import logo from "@/public/logo.png";
 import {
   appName,
   benchmarksRoute,

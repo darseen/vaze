@@ -5,7 +5,7 @@
     "start": { "cache": false },
     "build": {
       "dependsOn": ["^build"],
-      "outputs": ["dist/**", ".next/**", "build/**"]
+      "outputs": ["dist/**", ".next/**", "build/**", "out/**"]
     },
     "lint": {
       "dependsOn": ["^lint"]

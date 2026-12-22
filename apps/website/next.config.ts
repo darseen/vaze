@@ -5,6 +5,8 @@ import { PHASE_PRODUCTION_BUILD } from "next/constants";
 const withMDX = createMDX();
 
 const nextConfig: NextConfig = {
+  output: "export",
+  images: { unoptimized: true },
   reactStrictMode: true,
 };
 
@@ -12,7 +14,7 @@ export default function config(phase: string) {
   // canonical URLs, the sitemap and link previews would all point at localhost
   if (
     phase === PHASE_PRODUCTION_BUILD &&
-    (process.env.NETLIFY || process.env.CI) &&
+    process.env.CI &&
     !process.env.NEXT_PUBLIC_SITE_URL
   ) {
     throw new Error(

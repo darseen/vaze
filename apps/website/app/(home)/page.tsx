@@ -29,7 +29,7 @@ import {
   repoUrl,
   siteDescription,
 } from "@/lib/shared";
-import logo from "@/public/vaze.png";
+import logo from "@/public/logo.png";
 
 export const metadata: Metadata = {
   alternates: {

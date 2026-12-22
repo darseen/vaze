@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Schibsted_Grotesk } from "next/font/google";
-import { RootProvider } from "fumadocs-ui/provider/next";
+import { Provider } from "@/components/provider";
 import { appName, siteDescription, siteUrl } from "@/lib/shared";
 import "./global.css";
 
@@ -39,7 +39,7 @@ export default function Layout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="flex flex-col min-h-screen">
-        <RootProvider>{children}</RootProvider>
+        <Provider>{children}</Provider>
       </body>
     </html>
   );

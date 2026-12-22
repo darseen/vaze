@@ -32,14 +32,19 @@ Notable routes:
 - `/privacy`: the privacy policy, linked from the Google Play listing of the
   mobile app. Update its effective date whenever it changes.
 - `/docs` — the documentation pages.
-- `/api/search` — full-text search endpoint (Orama), used by the search
-  dialog.
+- `/api/search`: the search index, exported at build time and searched in the
+  browser by [`components/search.tsx`](./components/search.tsx).
 - `/llms.txt`, `/llms-full.txt`, and per-page `.md` variants — markdown
   exports for LLM consumption.
 - `/og/docs/...` — auto-generated Open Graph images.
 - `/sitemap.xml` and `/robots.txt`, generated from the content source.
 
 ## Deploying
+
+The site is a static export: `pnpm --filter website build` writes it to `out`,
+and any static host can serve it. It runs as a Railway Website, with
+`RAILPACK_SPA_OUTPUT_DIR` set to `apps/website/out`. Response headers for files
+without an extension are in [`public/_headers`](./public/_headers).
 
 Set `NEXT_PUBLIC_SITE_URL` to the public origin of the site (for example
 `https://vaze.dev`). It is read at build time and feeds canonical URLs, Open

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack -p 3001",
-    "build": "next build",
+    "build": "next build && node scripts/export-markdown.mjs",
     "start": "next start",
     "lint": "eslint ."
   },

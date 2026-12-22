@@ -1,6 +1,7 @@
 import { docsCard, ogSize } from "@/components/og-card";
 import { benchmarksRoute } from "@/lib/shared";
 
+export const dynamic = "force-static";
 export const alt =
   "Vaze benchmarks: Vaze and Seafile measured across sixteen everyday file operations";
 export const size = ogSize;
